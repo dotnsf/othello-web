@@ -1,3 +1,5 @@
+# Prompt for Microsoft Copilot(with `Auto` setting)
+
 - 「オセロ」というゲームは知ってますか？
   - オセロ（リバーシ）の概要等を答えさせる
 
